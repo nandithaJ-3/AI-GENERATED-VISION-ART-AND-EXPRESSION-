@@ -68,10 +68,5 @@ AI-based animations illustrate real-world environmental processes such as recycl
 Natural Language AI helps in creating expressive narratives that emotionally engage audiences.
 🌱 Conclusion
 
-The AI for Good: Vision, Art and Expression project demonstrates how AI can empower environmental sustainability by merging art, technology, and social awareness. It transforms sustainability from a scientific concept into a creative, inspiring movement, encouraging global audiences to imagine and build a greener future.
-
-
----
-
-Would you like me to make this formatted as a ready-to-submit report page (PDF or DOCX) with headings and design layout for your interview or project submission?
+The AI for Good: Vision, Art and Expression project demonstrates how AI can empower environmental sustainability by merging art, technology, and social awareness. It transforms sustainability from a scientific concept into a creative, inspiring movement, encouraging global audiences to imagine and build a greener future 
 
